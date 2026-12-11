@@ -1,0 +1,10 @@
+streamlit
+pdfplumber
+langchain==1.5.3
+langchain-openai==1.8.7
+langchain-community
+langchain-core
+langchain-text-splitters
+openai
+faiss-cpu
+tiktoken
